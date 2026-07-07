@@ -1,0 +1,9 @@
+services:
+  session-receipts:
+    build: .
+    ports:
+      - "8088:8088"
+    environment:
+      SR_TOKEN: sr_team_dev
+    volumes:
+      - ./data:/app/data

@@ -1,0 +1,18 @@
+port: 8088
+database_url: file:./data/session-receipts.db
+summarizer:
+  enabled: false
+  model: local-fallback
+  api_base: http://localhost:11434/v1
+  key_env: OPENAI_API_KEY
+digest:
+  enabled: true
+  at: "09:00"
+  tz: UTC
+  slack_webhook_env: SLACK_WEBHOOK
+flags:
+  session_cost_over_usd: 5
+  failed_tests_merged: true
+prices_file: ./prices.yaml
+retention_days: 180
+store_raw: true

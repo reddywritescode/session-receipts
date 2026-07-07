@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Session Receipts</title>
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <main>
+      <section class="hero">
+        <p class="eyebrow">Self-hosted team memory for coding agents</p>
+        <h1>Your agents did 40 things last night. Here's the receipt.</h1>
+        <p>Ingest Claude Code, Codex, and Cursor transcripts. Get summaries, decisions, costs, rollups, and a morning digest your team can actually read.</p>
+      </section>
+      <section>
+        <h2>Receipt anatomy</h2>
+        <div class="receipt">
+          <strong>dana · api-server · claude · 22m · $0.84</strong>
+          <p>Implemented rate limiting on /login using a sliding window; chose Redis over in-memory because multi-instance deploy.</p>
+          <p>Files: ratelimit.ts, server.ts, ratelimit.test.ts</p>
+        </div>
+      </section>
+      <section>
+        <h2>Morning digest</h2>
+        <p>Yesterday: 12 sessions · 3 repos · $14.20 · top: api-server ($9.10). Highlights: rate limiting shipped; flaky auth test fixed.</p>
+      </section>
+      <section>
+        <h2>Decision search</h2>
+        <p>Search "when did we switch ORMs?" and jump to the receipt where the agent chose Drizzle, Redis, or any other architectural fork in the road.</p>
+      </section>
+      <section>
+        <h2>Comparison</h2>
+        <table>
+          <tr><th></th><th>Session Receipts</th><th>Solo monitors</th></tr>
+          <tr><td>Team rollups</td><td>Yes</td><td>No</td></tr>
+          <tr><td>Decision memory</td><td>Yes</td><td>Partial</td></tr>
+          <tr><td>Daily digest</td><td>Yes</td><td>No</td></tr>
+        </table>
+      </section>
+      <section>
+        <h2>FAQ</h2>
+        <p>No telemetry. Single team token in v1. Optional BYO summarizer. Raw transcript storage can be disabled.</p>
+      </section>
+    </main>
+  </body>
+</html>

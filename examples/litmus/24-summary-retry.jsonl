@@ -1,0 +1,2 @@
+{"kind":"prompt","detail":"llm unavailable"}
+{"kind":"decision","detail":"Retry summarization","rationale":"receipt can exist before summary"}

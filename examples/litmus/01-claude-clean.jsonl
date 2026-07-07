@@ -1,0 +1,3 @@
+{"kind":"prompt","detail":"clean claude run"}
+{"kind":"file_edit","path":"src/a.ts","additions":4}
+{"kind":"decision","detail":"Keep local storage","rationale":"self-hosted default"}

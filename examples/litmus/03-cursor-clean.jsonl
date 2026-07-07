@@ -1,0 +1,3 @@
+{"kind":"prompt","detail":"cursor component change"}
+{"kind":"file_edit","path":"src/ui.ts","additions":12}
+{"kind":"test","command":"ui renders","status":"passed"}

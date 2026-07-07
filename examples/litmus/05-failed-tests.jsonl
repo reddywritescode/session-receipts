@@ -1,0 +1,2 @@
+{"kind":"command","command":"pnpm test","status":"failed"}
+{"kind":"test","command":"auth flow","status":"failed"}

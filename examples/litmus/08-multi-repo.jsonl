@@ -1,0 +1,3 @@
+{"kind":"prompt","detail":"touch api and web"}
+{"kind":"file_edit","path":"api/src/server.ts","additions":6}
+{"kind":"file_edit","path":"web/src/app.tsx","additions":9}

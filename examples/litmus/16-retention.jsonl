@@ -1,0 +1,2 @@
+{"kind":"prompt","detail":"old session prune check"}
+{"kind":"decision","detail":"Retain 180 days","rationale":"default ledger"}

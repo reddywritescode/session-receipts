@@ -1,0 +1,2 @@
+{"kind":"prompt","detail":"signed webhook"}
+{"kind":"decision","detail":"HMAC signatures","rationale":"prevent forged digest"}

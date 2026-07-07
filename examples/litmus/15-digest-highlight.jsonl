@@ -1,0 +1,2 @@
+{"kind":"prompt","detail":"fix flaky auth test"}
+{"kind":"test","command":"flaky auth test","status":"passed"}

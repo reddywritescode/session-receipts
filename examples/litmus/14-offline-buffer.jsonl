@@ -1,0 +1,2 @@
+{"kind":"prompt","detail":"server offline"}
+{"kind":"decision","detail":"Buffer locally","rationale":"collector must recover"}

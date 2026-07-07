@@ -1,0 +1,2 @@
+{"kind":"prompt","detail":"format files"}
+{"kind":"command","command":"pnpm lint","status":"passed"}

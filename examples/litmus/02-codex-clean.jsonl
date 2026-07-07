@@ -1,0 +1,3 @@
+{"kind":"prompt","detail":"codex refactor"}
+{"kind":"command","command":"pnpm test","status":"passed"}
+{"kind":"decision","detail":"Use shared runtime","rationale":"smaller API surface"}

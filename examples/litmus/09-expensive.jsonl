@@ -1,0 +1,2 @@
+{"kind":"prompt","detail":"deep migration","cost_usd":6.4}
+{"kind":"decision","detail":"Split migration","rationale":"reduce deploy risk"}

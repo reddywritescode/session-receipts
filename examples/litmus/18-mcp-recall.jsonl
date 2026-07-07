@@ -1,0 +1,2 @@
+{"kind":"prompt","detail":"search previous auth library decision"}
+{"kind":"decision","detail":"Expose search_decisions","rationale":"agent recall before re-deciding"}

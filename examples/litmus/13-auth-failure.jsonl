@@ -1,0 +1,2 @@
+{"kind":"prompt","detail":"bad team token observed"}
+{"kind":"decision","detail":"Return unauthorized","rationale":"consistent error taxonomy"}

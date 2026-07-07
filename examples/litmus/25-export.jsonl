@@ -1,0 +1,2 @@
+{"kind":"prompt","detail":"user exports data"}
+{"kind":"decision","detail":"JSON export","rationale":"clean uninstall path"}

@@ -1,0 +1,32 @@
+{
+  "name": "session-receipts",
+  "version": "0.1.0",
+  "description": "Team-readable receipts for coding-agent sessions.",
+  "type": "module",
+  "bin": {
+    "session-receipts": "./bin/session-receipts.mjs"
+  },
+  "files": [
+    "bin",
+    "src",
+    "client",
+    "parsers-pkg",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "lint": "node scripts/lint.mjs",
+    "typecheck": "node scripts/typecheck.mjs",
+    "test:unit": "node --test tests/unit/*.test.mjs",
+    "test:integration": "node --test tests/integration/*.test.mjs",
+    "test:e2e": "node --test tests/e2e/*.test.mjs",
+    "build": "node scripts/build.mjs",
+    "generate:assets": "node launch-assets/product-hunt/generate_assets.mjs",
+    "verify:transcripts": "node scripts/verify-transcripts.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "packageManager": "pnpm@11.7.0",
+  "license": "MIT"
+}
